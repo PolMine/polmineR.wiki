@@ -1,4 +1,3 @@
-Welcome to the driller wiki!
 # Installation
 ## System requirements
 The driller package can be installed on:
