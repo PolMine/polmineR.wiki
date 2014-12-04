@@ -57,7 +57,7 @@ On the command line again ...
 sudo R CMD INSTALL rcqp
 ```
 Now polmineR can be installed. That can be done from R ...
-```R
+```r
 library(„devtools“)
 install_github(„ablaette/DataTablesR“)
 install_github(„PolMine/polmineR“)
