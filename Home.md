@@ -19,34 +19,48 @@ The driller package can be installed on:
 - Java (for R-package xlsx)
 
 ## Installation on Linux
+If R is not yet installed ... 
 ```sh
 sudo apt-get update
 sudo apt-get install r-base
+sudo apt-get install texinfo # needed for creating vignettes
+sudo apt-get install texlive # needed for creating vignettes
+```
+Libraries that are needed for installing rcqp ...
+```
 sudo apt-get install libglib2.0-dev
-sudo apt-get install pkg-config <- War schon drauf
-sudo apt-get install libpcre3 libpcre3-dev <- War schon drauf
+sudo apt-get install pkg-config
+sudo apt-get install libpcre3 libpcre3-dev
 sudo apt-get install libcurl4-openssl-dev
 sudo apt-get install byacc
 sudo apt-get install flex
 sudo apt-get install bison
-gegebenenfalls sudp apt-get -f install vorher
-sudo apt-get install texinfo
-sudo apt-get install texlive
-
+sudo apt-get -f install # if needed
+```
+Install Java for (for package xlsx)
+```
 sudo apt-get install openjdk-7-jdk
 sudo R CMD javareconf
-
 sudo apt-get install r-cran-rjava
+
 ```
-In R 
+
+Install dependencies of rcqp in R
+```R
 install.packages(„plyr“)
 install.packages(„tm“)
 install.packages(„devtools“)
-install.packages(„RUNit“) (falls R out of date -> http://www.sysads.co.uk/2014/07/install-r-base-3-1-1-ubuntu-14-04/)
-
-raus aus R
+install.packages(„RUNit“)
+```
+On the command line again ...
+```
 sudo R CMD INSTALL rcqp
-
-In R
+```
+Now polmineR can be installed. That can be done from R ...
+```
 library(„devtools“)
-install_github(„ablaette/driller“)
+install_github(„ablaette/DataTablesR“)
+install_github(„PolMine/polmineR“)
+install_github(„PolMine/polmineR.graph“)
+install_github(„PolMine/polmineR.shiny“)
+```
