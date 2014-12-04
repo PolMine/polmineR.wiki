@@ -26,8 +26,8 @@ sudo apt-get install r-base
 sudo apt-get install texinfo # needed for creating vignettes
 sudo apt-get install texlive # needed for creating vignettes
 ```
-Libraries that are needed for installing rcqp ...
-```
+Libraries that are needed for installing rcqp - some installations from the command line ...
+```sh
 sudo apt-get install libglib2.0-dev
 sudo apt-get install pkg-config
 sudo apt-get install libpcre3 libpcre3-dev
@@ -38,7 +38,7 @@ sudo apt-get install bison
 sudo apt-get -f install # if needed
 ```
 Install Java for (for package xlsx)
-```
+```sh
 sudo apt-get install openjdk-7-jdk
 sudo R CMD javareconf
 sudo apt-get install r-cran-rjava
@@ -53,11 +53,11 @@ install.packages(„devtools“)
 install.packages(„RUNit“)
 ```
 On the command line again ...
-```
+```sh
 sudo R CMD INSTALL rcqp
 ```
 Now polmineR can be installed. That can be done from R ...
-```
+```R
 library(„devtools“)
 install_github(„ablaette/DataTablesR“)
 install_github(„PolMine/polmineR“)
