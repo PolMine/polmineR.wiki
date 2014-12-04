@@ -19,7 +19,7 @@ The driller package can be installed on:
 - Java (for R-package xlsx)
 
 ## Installation on Linux
-```bash
+```sh
 sudo apt-get update
 sudo apt-get install r-base
 sudo apt-get install libglib2.0-dev
