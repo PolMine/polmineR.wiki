@@ -50,7 +50,7 @@ Install dependencies of rcqp in R
 install.packages(„plyr“)
 install.packages(„tm“)
 install.packages(„devtools“)
-install.packages(„RUNit“)
+install.packages(„RUnit“)
 ```
 On the command line again ...
 ```sh
