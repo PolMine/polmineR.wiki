@@ -84,23 +84,18 @@ sudo port install glib2
 sudo port install pkgconfig
 sudo port install pcre
 ```
-Open R and install dependencies of rcqp:
+Open R, install dependencies and rcqp in the following order:
 ```R
 install.packages(“RUnit“)
 install.packages(“devtools“)
 install.packages(“plyr“)
 install.packages(“tm“)
+install.packages("rcqp")
 ```
-Leave R and and download the rcqp package:
+
+Now polmineR can be installed. To install the development version,
+proceed as follows:
 ```R
-http://polmine.sowi.uni-due.de/pkg/rcqp/
-```
-Unzip the package and open the terminal again. Locate the parent folder of rcqp and enter:
-```
-sudo R CMD install rcqp
-```
-Now polmineR can be installed. That can be done from R again...
-<code>
 library(“devtools“)
 devtools::install_github(„PolMine/polmineR“)
-</code>
+```
