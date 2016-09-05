@@ -64,3 +64,43 @@ install_github(„PolMine/polmineR“)
 install_github(„PolMine/polmineR.graph“)
 install_github(„PolMine/polmineR.shiny“)
 ```
+
+## Installation on Mac
+
+Before installing polmineR on Mac OS you need to install:  
+  - Xcode (Install via Mac App Store)
+  - R ([[http://www.r-project.org]])
+  - Macports ([[https://www.macports.org]])  
+
+Reboot your Mac. After the reboot open the terminal again and install the Command Line Tool for Xcode:
+```sh
+xcode-select -- install
+```
+When Xcode has successfully updated go back to the terminal:
+
+```sh
+sudo port -v selfupdate
+sudo port install glib2
+sudo port install pkgconfig
+sudo port install pcre
+```
+Open R and install dependencies of rcqp:
+```R
+install.packages(“RUnit“)
+install.packages(“devtools“)
+install.packages(“plyr“)
+install.packages(“tm“)
+```
+Leave R and and download the rcqp package:
+```R
+http://polmine.sowi.uni-due.de/pkg/rcqp/
+```
+Unzip the package and open the terminal again. Locate the parent folder of rcqp and enter:
+```
+sudo R CMD install rcqp
+```
+Now polmineR can be installed. That can be done from R again...
+<code>
+library(“devtools“)
+devtools::install_github(„PolMine/polmineR“)
+</code>
