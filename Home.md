@@ -19,50 +19,36 @@ The driller package can be installed on:
 - Java (for R-package xlsx)
 
 ## Installation on Linux
-If R is not yet installed ... 
+
+If R is not yet installed open the terminal and install the following:
 ```sh
 sudo apt-get update
-sudo apt-get install r-base
-sudo apt-get install texinfo # needed for creating vignettes
-sudo apt-get install texlive # needed for creating vignettes
-```
-Libraries that are needed for installing rcqp - some installations from the command line ...
-```sh
 sudo apt-get install libglib2.0-dev
-sudo apt-get install pkg-config
-sudo apt-get install libpcre3 libpcre3-dev
+sudo apt-get install libssl-dev
 sudo apt-get install libcurl4-openssl-dev
-sudo apt-get install byacc
-sudo apt-get install flex
-sudo apt-get install bison
-sudo apt-get -f install # if needed
-```
-Install Java for (for package xlsx)
-```sh
-sudo apt-get install openjdk-7-jdk
-sudo R CMD javareconf
-sudo apt-get install r-cran-rjava
-
 ```
 
-Install dependencies of rcqp in R
+You can install R via apt-get:
+```
+sudo apt-get install r-base
+```
+Or you can download R from the developers site: [[http://www.R-Project.org]] 
+We also recommend the installation of R-Studio: [[https://www.rstudio.com]]
+
+Open R and install dependencies of rcqp:
 ```R
-install.packages(„plyr“)
-install.packages(„tm“)
-install.packages(„devtools“)
-install.packages(„RUnit“)
+install.packages(“RUnit“)
+install.packages(“devtools“)
+install.packages(“plyr“)
+install.packages(“tm“)
+install.packages("rcqp")
 ```
-On the command line again ...
-```sh
-sudo R CMD INSTALL rcqp
-```
-Now polmineR can be installed. That can be done from R ...
-```r
-library(„devtools“)
-install_github(„ablaette/DataTablesR“)
-install_github(„PolMine/polmineR“)
-install_github(„PolMine/polmineR.graph“)
-install_github(„PolMine/polmineR.shiny“)
+
+Now polmineR can be installed. You can install the release available at CRAN, 
+or install the development version as follows:
+```R
+library(“devtools“)
+devtools::install_github(„PolMine/polmineR“)
 ```
 
 ## Installation on Mac
