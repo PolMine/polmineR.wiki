@@ -24,6 +24,7 @@ If R is not yet installed, you can download R from the R website: [[http://www.R
 Alternatively, you can install R via apt-get. As some packages may require a recent R version, make sure you have one of the R mirrors in your sources list first (see also [[https://cran.rstudio.com/bin/linux/ubuntu/]]).
 ```
 sudo sh -c 'echo "deb https://cran.rstudio.com/bin/linux/ubuntu xenial/" >> /etc/apt/sources.list'
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
 ```
 
 Then install R:
