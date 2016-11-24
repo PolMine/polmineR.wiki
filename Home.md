@@ -38,9 +38,9 @@ rm rstudio-1.0.44-amd64.deb
 
 
 ```sh
-sudo apt-get install libglib2.0-dev
-sudo apt-get install libssl-dev
-sudo apt-get install libcurl4-openssl-dev
+sudo apt-get install libglib2.0-0 libglib2.0-dev
+sudo apt-get install libpcre3 libpcre3-dev pcre-devel pcre-grep
+sudo apt-get install flex bison
 ```
 
 
