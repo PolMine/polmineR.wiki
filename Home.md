@@ -1,6 +1,6 @@
 # Installation
 ## System requirements
-The driller package can be installed on:
+The polmineR package can be installed on:
 - Mac OS
 - Unix/Linux Systems
 
@@ -20,33 +20,44 @@ The driller package can be installed on:
 
 ## Installation on Linux
 
-If R is not yet installed open the terminal and install the following:
-```sh
+If R is not yet installed, you can download R from the R website: [[http://www.R-Project.org]]
+Alternatively, you can install R via apt-get:
+
+```
 sudo apt-get update
+sudo apt-get install r-base r-base-dev
+```
+
+Using polmineR in the RStudio IDE is highly recommended. You can get RStudio either from the website of RStudio ([[https://www.rstudio.com]]), or do it in the terminal. Make sure that you get the most recent release!
+```
+sudo apt-get install gdebi-core
+wget https://download1.rstudio.org/rstudio-1.0.44-amd64.deb
+sudo gdebi -n rstudio-1.0.44-amd64.deb
+rm rstudio-1.0.44-amd64.deb
+```
+
+
+```sh
 sudo apt-get install libglib2.0-dev
 sudo apt-get install libssl-dev
 sudo apt-get install libcurl4-openssl-dev
 ```
 
-You can install R via apt-get:
-```
-sudo apt-get install r-base
-```
-Or you can download R from the developers site: [[http://www.R-Project.org]] 
-We also recommend the installation of R-Studio: [[https://www.rstudio.com]]
 
 Open R and install dependencies of rcqp:
 ```R
-install.packages(“RUnit“)
-install.packages(“devtools“)
-install.packages(“plyr“)
-install.packages(“tm“)
-install.packages("rcqp")
+install.packages(“RUnit“, “plyr“, “tm“, "rcqp")
 ```
 
-Now polmineR can be installed. You can install the release available at CRAN, 
-or install the development version as follows:
+Now polmineR can be installed. To install the release available at CRAN, open an R terminal:
+```
+install.packages("polmineR")
+```
+
+Development versions of the package are available at GitHub. You either clone the repo, or use the devtools-mechanism to install the package
+
 ```R
+install.packages("devtools") # if devtools is not yet installed
 library(“devtools“)
 devtools::install_github(„PolMine/polmineR“)
 ```
