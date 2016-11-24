@@ -36,20 +36,24 @@ sudo gdebi -n rstudio-1.0.44-amd64.deb
 rm rstudio-1.0.44-amd64.deb
 ```
 
+The rcqp package is a crucial dependency of the polmineR package, and it requires a set of C libraries to be installed. The easiest way to install these libraries is to use the apt-get mechanism:
 
 ```sh
 sudo apt-get install libglib2.0-0 libglib2.0-dev
-sudo apt-get install libpcre3 libpcre3-dev pcre-devel pcre-grep
+sudo apt-get install libpcre3 libpcre3-dev
 sudo apt-get install flex bison
 ```
 
 
-Open R and install dependencies of rcqp:
+Open R and install dependencies of rcqp, and finally rcqp:
 ```R
-install.packages(“RUnit“, “plyr“, “tm“, "rcqp")
+install.packages(pkgs = c("RUnit", "plyr"
+install.packages("slam")
+install.packages("tm")
+install.packages("rcqp")
 ```
 
-Now polmineR can be installed. To install the release available at CRAN, open an R terminal:
+Now polmineR can be installed. To install the release available at CRAN:
 ```
 install.packages("polmineR")
 ```
