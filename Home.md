@@ -21,7 +21,7 @@ The polmineR package can be installed on:
 ## Installation on Linux
 
 If R is not yet installed, you can download R from the R website: [[http://www.R-Project.org]]
-Alternatively, you can install R via apt-get:
+Alternatively, you can install R via apt-get. As some packages may require a recent R version, make sure you have one of the R mirrors in your sources list (see [[https://cran.rstudio.com/bin/linux/ubuntu/]]). The install R:
 
 ```
 sudo apt-get update
@@ -47,8 +47,8 @@ sudo apt-get install flex bison
 
 Open R and install dependencies of rcqp, and finally rcqp:
 ```R
-install.packages(pkgs = c("RUnit", "plyr"
-install.packages("slam")
+install.packages(pkgs = c("RUnit", "plyr")
+install.packages("slam") # caution - the slam package may require R version 3.3.1 or higher
 install.packages("tm")
 install.packages("rcqp")
 ```
