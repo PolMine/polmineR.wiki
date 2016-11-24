@@ -53,7 +53,7 @@ sudo apt-get install flex bison
 
 Open R and install dependencies of rcqp, and finally rcqp:
 ```R
-install.packages(pkgs = c("RUnit", "plyr")
+install.packages(pkgs = c("RUnit", "plyr"))
 install.packages("slam") # caution - the slam package may require R version 3.3.1 or higher
 install.packages("tm")
 install.packages("rcqp")
