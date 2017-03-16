@@ -3,8 +3,62 @@
 The polmineR package can be installed on:
 - Mac OS
 - Unix/Linux Systems
+- Windows (32bit R)
 
-*To explain:* The polmineR is an R-package meant to be portable. However, the rcqp-package, which is the crucial interface to use the Open Corpus Workbench as an interface cannot be installed on Windows systems. Windows users might either set up a dual boot system, or run Linux in a virtual environment. A lightweight Lubuntu with an installation of the PolMine-Toolkit is available with the "PolMine-Distro".
+## Installation on Windows
+
+The key dependency of the 'polmineR' package is the package 'rcqp'. A requirement for installing rcqp is the package plyr, which needs to be installed first.
+
+````
+install.packages("plyr")
+```
+Windows binaries for the rcqp package are not available at CRAN. Binaries can be installed from a so-called 'drat' repository at GitHub:
+
+```
+install.packages("rcqp", repos = "http://github.polmine.io/drat", type = "win.binary")
+```
+
+Explanation: Compiling the C code in the rcqp package on a windows machine is not possible directly. The package available at the 'drat' repository uses a cross-compilation of these C libraries, i.e. they have been prepared for windows on a MacOS/Linux machine.
+
+Some packages are required for the polmineR installation that are not installed automatically.
+
+```
+install.packages(pkgs = c("htmltools", "htmlwidgets", "magrittr", "iterators", "NLP"))
+```
+
+The latest stable version of polmineR can then be installed from CRAN
+
+```
+install.packages("polmineR")
+```
+If you want to work with the development version, it can be installed from GitHub. The easiest way to do this, is to use a mechanism offered by the package devtools.
+
+```
+install.packages("devtools")
+devtools::install_github("PolMine/polmineR", ref = "dev")
+```
+
+The installation may throw warnings. There are two types of warnings you can ignore:
+- The environment variable CORPUS_REGISTRY is not defined.
+- Error: package 'rcqp' is not installed for 'arch = x64'
+
+As mentioned, windows binaries are not yet available for 64bit R at present. The environment variable "CORPUS_REGISTRY" can be set as follows in R:
+
+```
+Sys.setenv(CORPUS_REGISTRY = "C:/PATH/TO/YOUR/REGISTRY")
+```
+To set the environment variable CORPUS_REGISTRY permanently, see the instructions R offer how to find the file '.Renviron' or '.Renviron.site':
+
+```
+?Startup
+``` 
+
+Finally: polmineR uses the environment offered by the RStudio IDE, and working with RStudio is highly recommended. However, as polmineR is currently only available for 32bit R, you may have to check in the settings of RStudio that it will call 32bit R. Check the startup message. If everything works, check whether polmineR can be loaded.
+
+```
+library(polmineR)
+corpus() # to see corpora available at your system
+```
 
 ## Dependencies
 ### R-packages
