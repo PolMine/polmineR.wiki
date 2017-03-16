@@ -3,7 +3,7 @@
 The polmineR package can be installed on:
 - Mac OS
 - Unix/Linux Systems
-- Windows (32bit R)
+- Windows (32bit R only)
 
 ## Installation on Windows
 
