@@ -53,6 +53,8 @@ To set the environment variable CORPUS_REGISTRY permanently, see the instruction
 ?Startup
 ``` 
 
+One important note concerning the CORPUS_REGISTRY environment variable: The corpora on your system will not be found, if there is any whitespace in the path pointing to the registry. We do not yet know any workaround, it there is whitespace. In that case, please consider copying the files of the registry and the indexed_corpora to a directory without whitespace (a directory such as "C:/cwb").
+
 Finally: polmineR uses the environment offered by the RStudio IDE, and working with RStudio is highly recommended. However, as polmineR is currently only available for 32bit R, you may have to check in the settings of RStudio that it will call 32bit R. Check the startup message. If everything works, check whether polmineR can be loaded.
 
 ```R
